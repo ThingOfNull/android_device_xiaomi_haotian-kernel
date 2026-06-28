@@ -152,6 +152,7 @@ mhi_dev_satellite.ko
 pinctrl-spmi-gpio.ko
 pinctrl-spmi-mpp.ko
 gpio-mi-t1.ko
+gpio-tiantong-msc06a.ko
 pci-msm-drv.ko
 clk-scmi.ko
 evacc-tuna.ko
@@ -219,6 +220,7 @@ qti_dmof_scmi.ko
 qti-fixed-regulator.ko
 qcom-amoled-regulator.ko
 qti-ocp-notifier.ko
+wl2868c-msc06a-regulator.ko
 hvc_gunyah.ko
 msm_geni_serial.ko
 rdbg.ko
@@ -252,6 +254,8 @@ redriver.ko
 nb7vpq904m.ko
 pm8941-pwrkey.ko
 qcom-hv-haptics.ko
+cs40l26-core.ko
+cs40l26-i2c.ko
 mi_fp.ko
 i2c-msm-geni.ko
 i3c-master-msm-geni.ko
@@ -329,6 +333,7 @@ leds-qcom-flash.ko
 leds-qcom-lpg.ko
 leds-qti-flash.ko
 cs_dsp.ko
+cl_dsp-core.ko
 si_core_module.ko
 mem_object.ko
 qcom-rng.ko
@@ -337,7 +342,6 @@ mi_mempool.ko
 proc_exit.ko
 mi_wmark.ko
 mi_perf_memory.ko
-mi_damon.ko
 binder_prio.ko
 scene_swappiness.ko
 qcom_pil_info.ko
@@ -408,6 +412,7 @@ stm_heartbeat.ko
 stm_ftrace.ko
 snd-usb-audio-qmi.ko
 snd-soc-hdmi-codec.ko
+snd-soc-cs40l26.ko
 dns_resolver.ko
 qrtr-smd.ko
 qrtr-tun.ko
