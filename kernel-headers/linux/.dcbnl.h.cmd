@@ -1,1 +1,0 @@
-savedcmd_usr/include/linux/dcbnl.h := sh /home/nawo/Work/lineage/kernel/qcom/sm8750/scripts/headers_install.sh /home/nawo/Work/lineage/kernel/qcom/sm8750/include/uapi/linux/dcbnl.h usr/include/linux/dcbnl.h

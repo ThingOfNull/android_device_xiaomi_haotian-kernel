@@ -1,1 +1,0 @@
-savedcmd_usr/include/linux/i2o-dev.h := sh /home/nawo/Work/lineage/kernel/qcom/sm8750/scripts/headers_install.sh /home/nawo/Work/lineage/kernel/qcom/sm8750/include/uapi/linux/i2o-dev.h usr/include/linux/i2o-dev.h

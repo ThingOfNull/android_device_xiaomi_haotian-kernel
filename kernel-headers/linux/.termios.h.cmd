@@ -1,1 +1,0 @@
-savedcmd_usr/include/linux/termios.h := sh /home/nawo/Work/lineage/kernel/qcom/sm8750/scripts/headers_install.sh /home/nawo/Work/lineage/kernel/qcom/sm8750/include/uapi/linux/termios.h usr/include/linux/termios.h

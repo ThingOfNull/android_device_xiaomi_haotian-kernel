@@ -1,1 +1,0 @@
-savedcmd_usr/include/rdma/bnxt_re-abi.h := sh /home/nawo/Work/lineage/kernel/qcom/sm8750/scripts/headers_install.sh /home/nawo/Work/lineage/kernel/qcom/sm8750/include/uapi/rdma/bnxt_re-abi.h usr/include/rdma/bnxt_re-abi.h

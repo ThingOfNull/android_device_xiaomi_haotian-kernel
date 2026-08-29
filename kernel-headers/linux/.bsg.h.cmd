@@ -1,1 +1,0 @@
-savedcmd_usr/include/linux/bsg.h := sh /home/nawo/Work/lineage/kernel/qcom/sm8750/scripts/headers_install.sh /home/nawo/Work/lineage/kernel/qcom/sm8750/include/uapi/linux/bsg.h usr/include/linux/bsg.h

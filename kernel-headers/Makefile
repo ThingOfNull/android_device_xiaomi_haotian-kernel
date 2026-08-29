@@ -1,11 +1,10 @@
-VERSION = 6
-PATCHLEVEL = 6
-SUBLEVEL = 104
+KERNEL_HEADERS_TARBALL := $(abspath $(CURDIR)/../prebuilt_kernel_headers.tar.gz)
+
+.PHONY: all headers_install
 
 headers_install:
-	@mkdir -p $(O)/usr/include
-	@rsync -mrq $(shell pwd)/* $(O)/usr/include
+	@mkdir -p $(O)
+	@gzip -dc $(KERNEL_HEADERS_TARBALL) | tar -xf - -C $(O)
 
 all:
 	@true
-

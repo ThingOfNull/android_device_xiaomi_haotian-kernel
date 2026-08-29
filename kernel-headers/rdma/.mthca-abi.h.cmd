@@ -1,1 +1,0 @@
-savedcmd_usr/include/rdma/mthca-abi.h := sh /home/nawo/Work/lineage/kernel/qcom/sm8750/scripts/headers_install.sh /home/nawo/Work/lineage/kernel/qcom/sm8750/include/uapi/rdma/mthca-abi.h usr/include/rdma/mthca-abi.h

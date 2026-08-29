@@ -1,1 +1,0 @@
-savedcmd_usr/include/xen/privcmd.h := sh /home/nawo/Work/lineage/kernel/qcom/sm8750/scripts/headers_install.sh /home/nawo/Work/lineage/kernel/qcom/sm8750/include/uapi/xen/privcmd.h usr/include/xen/privcmd.h
