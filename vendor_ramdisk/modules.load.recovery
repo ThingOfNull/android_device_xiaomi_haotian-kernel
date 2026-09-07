@@ -373,6 +373,8 @@ hangdetect.ko
 mi_stack.ko
 mi_ubt_test.ko
 bootmonitor.ko
+xiaomi_touch.ko
+synaptics_tcm2.ko
 mi_trace.ko
 swinfo.ko
 perfmgr.ko
